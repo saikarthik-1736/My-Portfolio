@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0;font-family:Arial,sans-serif}
+body{background:#f3f6fa;color:#1a2b3c;font-size:19px}
+body::before{content:"";position:fixed;inset:0;background:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600') center/cover;filter:blur(7px);opacity:.28;z-index:-1}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 30px;background:#fff;position:sticky;top:0}
+.logo{display:flex;flex-direction:row;align-items:center;gap:10px;font-weight:bold;font-size:22px}
+.logo span{width:42px;height:42px;min-width:42px;background:#174a6e;color:#fff;display:flex;justify-content:center;align-items:center;border-radius:50%}
+nav{display:flex;gap:24px;align-items:center}
+header a{color:#1a2b3c;text-decoration:none;font-weight:bold;font-size:19px}
+header a:hover{color:#174a6e}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:70px 20px}
+.hero h1{font-size:60px}
+.hero h1 span{color:#174a6e}
+.hero p{color:#555;margin:12px 0 22px;font-size:20px}
+.btn{display:inline-block;background:#174a6e;color:#fff !important;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:19px;border:2px solid #174a6e}
+.btn:hover{background:#fff;color:#174a6e !important}
+.box{max-width:850px;margin:50px auto;padding:0 20px;text-align:center}
+.box h2{color:#174a6e;font-size:38px;margin-bottom:12px}
+.box p{font-size:20px;line-height:1.8;color:#444}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:900px;margin:30px auto;padding:0 20px;justify-items:center;align-items:stretch}
+.card{background:#fff;padding:22px;border-radius:12px;width:100%;text-align:center}
+.card img{width:100%;border-radius:10px;margin-bottom:10px}
+.card h3{color:#174a6e;font-size:24px;margin-bottom:8px}
+.card h3 a{color:#174a6e;text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card p{font-size:18px;line-height:1.7;color:#555}
+.proj{max-width:900px;margin:20px auto;padding:0 20px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.contact{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:20px;font-size:19px}
+.contact a{color:#174a6e;text-decoration:none}
+footer{text-align:center;padding:20px;color:#777;font-size:17px}
+@media(max-width:700px){header{flex-direction:column;gap:10px}nav{flex-wrap:wrap;justify-content:center}.grid{grid-template-columns:1fr}.proj{grid-template-columns:1fr}.hero h1{font-size:38px}}
